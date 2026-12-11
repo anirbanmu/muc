@@ -5,7 +5,7 @@
   "type": "module",
   "main": "dist/cli.bundle.cjs",
   "scripts": {
-    "build": "esbuild src/cli.ts --bundle --platform=node --target=node20 --outfile=dist/cli.bundle.cjs --format=cjs --banner:js='#!/usr/bin/env node'",
+    "build": "esbuild src/cli.ts --bundle --platform=node --target=node24 --outfile=dist/cli.bundle.cjs --format=cjs --banner:js='#!/usr/bin/env node'",
     "start": "node --env-file=../../.env dist/cli.bundle.cjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
