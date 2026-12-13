@@ -103,7 +103,7 @@ fly deploy
 
 **Frontend:** Vue 3, Vite, Pinia (state management), Vitest (testing)
 
-**Backend:** Express.js, Node.js 22, NodeCache (in-memory caching)
+**Backend:** Express.js, Node.js 26, NodeCache (in-memory caching)
 
 **Shared:** TypeScript, ESBuild (bundling), npm workspaces
 
